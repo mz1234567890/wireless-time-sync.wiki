@@ -1,0 +1,1 @@
+References in terms of research papers, software repositories, and hardware datasheets
