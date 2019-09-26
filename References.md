@@ -11,8 +11,15 @@ CheepSync is a time synchronization service for BLE devices that is able to hand
 Summary
 
 
-
 ## Software Repositories:
 
 
 ## Hardware Datasheets:
+
+We will be syncing BLE between three different embedded systems devices. Currently, our top candidates include:
+
+* **LaunchPad Development Kit**
+* **SensorTag**
+* **ESP32**
+
+
