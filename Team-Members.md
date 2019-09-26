@@ -1,6 +1,9 @@
 ## Michael Zeimbekakis
 
-Bio
+Michael is a Master's student at UMass Amherst studying Electrical and Computer Engineering. He currently works as a TA for Data Structures and Algorithms.
+
+GitHub: https://github.com/mz1234567890
+LinkedIn: https://www.linkedin.com/in/mzeimbekakis/
 
 ## Jackie Lagasse
 
