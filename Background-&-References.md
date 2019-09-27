@@ -4,9 +4,9 @@
 
 **Farzad Asgarian, Khalil Najafi**
 
-Summary: This paper uses a BLE synchronization protocol in which timestamps are sent at initialization (referred to here as synchronous timeslot), and other timestamps are used over time to help re-synchronize the clocks if needed (referred to as synchronous task). The clock frequency of the master (device with the "correct" time) and all nodes is high during synchronous timeslot, while the clock frequency of all nodes is decreased during synchronous tasks in order to save power and radio activity. A technique called frequency scaling is used alongside a synchronization protocol that they developed called BlueSync. However, this 
+Summary: This paper uses a BLE synchronization protocol in which timestamps are sent at initialization (referred to here as synchronous timeslot), and other timestamps are used over time to help re-synchronize the clocks if needed (referred to as synchronous task). The clock frequency of the master (device with the "correct" time) and all nodes is high during synchronous timeslot, while the clock frequency of all nodes is decreased during synchronous tasks in order to save power and radio activity. This technique called frequency scaling is used alongside a synchronization protocol that they developed called BlueSync. In this way, they are able to achieve synchronization with low power usage.
 
-Notes: We will take frequency scaling and the BlueSync protocol into consideration when deciding on a time synchronization protocol. If 
+Notes: The main drawback of this approach is that a sensor node would have to run at two clock frequencies, with a low clock frequency being used after the initial synchronization is performed. This might be undesirable for certain applications. We will take frequency scaling and the BlueSync protocol into consideration when deciding on a time synchronization protocol.
 
 **Precise synchronization time stamp generation for Bluetooth low energy (2016)**
 
