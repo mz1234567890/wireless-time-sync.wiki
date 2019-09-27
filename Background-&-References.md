@@ -12,9 +12,10 @@ Notes: The main drawback of this approach is that a sensor node would have to ru
 
 **Carl C. Rheinländer, Norbert Wehn**
 
-Summary:
+Summary: In this project, hardware timestamps are generated on BLE devices to improve synchronization between devices. They use the BLE SoC nRF51822 by Nordic
+Semiconductor for this research. Two main principles are used to obtain the hardware timestamp; first they perform a software interrupt to notify the BLE device of activity, and then they generate a hardware timestamp in the form of power consumption by using a current shunt monitor. By monitoring the current across the shunt, they can determine when BLE transmissions were sent or received. They were able to achieve a standard deviation of 0.9 us between clocks of synchronized devices.
 
-Notes:
+Notes: This work achieves a very high accuracy between synchronized BLE devices. They were able to properly obtain a hardware timestamp by exploiting the power consumption of the BLE device, which is impressive. One drawback of this technique is that it requires the user to construct a shunt monitor, which may not be desirable for many applications. In our project, we hope to find another way to obtain hardware timestamps.
 
 **CheepSync: A Time Synchronization Service for Resource Constrained Bluetooth LE Advertisers (2016)**
 
